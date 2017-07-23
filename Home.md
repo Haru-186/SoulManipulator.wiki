@@ -12,7 +12,7 @@ Webサイトの手順に沿って実施。
 https://git-for-windows.github.io/
 
 git は、Git Bash から使用できます。  
-Git Bash の軌道手順は以下のとおり。
+Git Bash の起動手順は以下のとおり。
 
 1. エクスプローラで任意のフォルダを開く
 2. 右クリックし、「Git Bash Here」を選択。  
