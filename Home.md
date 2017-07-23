@@ -28,7 +28,7 @@ http://qiita.com/ay3/items/8d758ebde41d256a32dc
 ---
 # Git の使い方
 
-## 作成したてのリポジトリにファイルを追加する方法
+##　作成したてのリポジトリにファイルを追加する方法 (← 実施済みなので、このプロジェクトでは不要)
 
 1. 構成管理をするフォルダのルートで、Git Bash を開く。
 2. Git Bash 上で `git init`　と入力。 (PCのローカルに git のメタファイルが作られる. → 「.git」フォルダ)
@@ -48,7 +48,7 @@ http://qiita.com/ay3/items/8d758ebde41d256a32dc
 6. Git Bash 上で `git push origin master` と入力。  
     Git Hub 上のリポジトリが更新される。
 
-## 作成済みのリポジトリを PCローカルに取得する方法
+## 作成済みのリポジトリを PCローカルに取得する方法 (共同開発者向け)
 
 1. リポジトリのファイルを取得したいフォルダ上で Git Bash を起動する。
 2. Git Bash 上で、`git clone https://github.com/Haru-186/SoulManipulator`　と入力する。
