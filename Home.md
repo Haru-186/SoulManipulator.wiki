@@ -28,12 +28,12 @@ http://qiita.com/ay3/items/8d758ebde41d256a32dc
 ---
 # Git の使い方
 
-## Git Hub で作成したリポジトリにファイルを追加する方法 (構成管理の開始)
+## 作成したてのリポジトリにファイルを追加する方法
 
 1. 構成管理をするフォルダのルートで、Git Bash を開く。
 2. Git Bash 上で `git init`　と入力。 (PCのローカルに git のメタファイルが作られる. → 「.git」フォルダ)
-3. Git Bash 上で `git remote add origin (URL)` と入力。 (origin という名前で、今後はこのリポジトリにアクセスする)  
-    例) このリポジトリの場合は、`git remote add origin https://github.com/Haru-186/SoulManipulator.git`
+3. Git Bash 上で `git remote add origin https://github.com/Haru-186/SoulManipulator` と入力。   
+    (origin という名前で、今後はこのリポジトリにアクセスする)  
 4. Git Bash 上で `git add .`　と入力。 (現在のフォルダ以下のファイルすべてをステージング(コミットする手前の状態)にする.)  
     注) 構成管理したくないファイルがある場合は、「.gitignore」にあらかじめ記載しておく。(ファイル名, フォルダ名, 拡張子名, etc)  
     このリポジトリにも .gitignore は追加済み。
@@ -47,6 +47,11 @@ http://qiita.com/ay3/items/8d758ebde41d256a32dc
     以上の手順で、PCローカルのリポジトリへのコミットが完了。 (まだ、Git Hub 上のリポジトリは更新されない)
 6. Git Bash 上で `git push origin master` と入力。  
     Git Hub 上のリポジトリが更新される。
+
+## 作成済みのリポジトリを PCローカルに取得する方法
+
+1. リポジトリのファイルを取得したいフォルダ上で Git Bash を起動する。
+2. Git Bash 上で、`git clone https://github.com/Haru-186/SoulManipulator`　と入力する。
 
 ## ブランチを作って開発を始める
 **ブランチの作成、コミット/プッシュのやり方**
@@ -72,21 +77,15 @@ http://qiita.com/ay3/items/8d758ebde41d256a32dc
 # Gitコマンドリファレンス
 
 ## ログを見る
-`git log <num>`
+`git log`
 
-num はオプション。いくつまで遡ってログを表示するか指定する。
+log の後ろに数字を付けて、いくつまで遡ってログを表示するか指定することも可能。
 
 ##　最新のコミットと、ステージング前(add前) の diff を見る。
 `git diff`
 
 diff表示中は、矢印キーでスクロール可。
 「:q」+Enter で終了。
-
-## リポジトリのクローンを作る
-`git clone <リポジトリのURL>`
-
-cloneを作ると構成管理が始まる。
-構成管理を止めたい場合は、.gitフォルダを削除する。
 
 ## ファイルの変更を確認
 `git status -s`
@@ -101,10 +100,11 @@ cloneを作ると構成管理が始まる。
 ## ローカルリポジトリにコミット
 `git commit`
 
--aオプション: 
+-aオプション: を付けると、 `git add .`  + `git commit` と同じ振る舞いになる。
+-mオプション: `git commit -m"<log message>"` で、ログを <log message> としてコミットする。(viでの ログ入力 をスキップする)
 
 ## ローカルリポジトリの内容をグローバルリポジトリにコミット(プッシュ)
-```git push origin <ブランチ名>```
+`git push origin <ブランチ名>`
 
 これをやると他の人に見えるようになる。
 
