@@ -1,8 +1,8 @@
- ![]()
-  ![](https://github.com/Haru-186/SoulManipulator/wiki/images/nyoro2.png)
- ![](https://github.com/Haru-186/SoulManipulator/wiki/images/nyoro2.png)
+![a](https://github.com/Haru-186/SoulManipulator/wiki/images/ICON.jpg)
+![b](https://github.com/Haru-186/SoulManipulator/wiki/images/ICON.jpg)
+![](images/ICON.jpg)
 
-<img src="https://github.com/Haru-186/SoulManipulator.wiki.git/images/nyoro2.png">
+<img src="https://github.com/Haru-186/SoulManipulator/wiki/images/ICON.jpg">
 
 # このページは？
 JavaScript で重要そうなものを、つらつら書いていきます。
