@@ -19,6 +19,5 @@ javascriptでは、スコープは
 
 参照元: http://qiita.com/katsukii/items/cfe9fd968ba0db603b1e
 
-![](wiki/images/nyoro2.png)
-![](images/nyoro2.png)
-
+![](/wiki/images/nyoro2.png)
+![](/images/nyoro2.png)
