@@ -1,3 +1,9 @@
+ ![]()
+  ![](https://github.com/Haru-186/SoulManipulator/wiki/images/nyoro2.png)
+ ![](https://github.com/Haru-186/SoulManipulator/wiki/images/nyoro2.png)
+
+<img src="https://github.com/Haru-186/SoulManipulator/wiki/images/nyoro2.png">
+
 # このページは？
 JavaScript で重要そうなものを、つらつら書いていきます。
 
@@ -18,6 +24,3 @@ javascriptでは、スコープは
 即時関数は、そういった有効範囲の狭い変数をグローバルっぽく定義するために使う。
 
 参照元: http://qiita.com/katsukii/items/cfe9fd968ba0db603b1e
-
-![](/wiki/images/nyoro2.png)
-![](/images/nyoro2.png)
