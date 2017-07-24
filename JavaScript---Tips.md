@@ -18,3 +18,5 @@ javascriptでは、スコープは
 即時関数は、そういった有効範囲の狭い変数をグローバルっぽく定義するために使う。
 
 参照元: http://qiita.com/katsukii/items/cfe9fd968ba0db603b1e
+
+![](/images/ICON.jpg)
