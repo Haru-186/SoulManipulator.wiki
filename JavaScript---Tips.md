@@ -75,7 +75,7 @@ http://yume-build.com/blog/archives/35
 ## Java と JavaScript は全く関係ない
 Javaという名前が入っているが、Javaとは根本的に異なる言語。  
 単に、作った時に Java が流行っていたという理由で JavaScript と名前になっているだけ。  
-そのため、名前が似ている以外に共通点はないと思った方が無難。
+そのため、名前が似ている以外に共通点はないと思ってよい。
 
 ## JavaScript の正式名称は ECMAScript
 
