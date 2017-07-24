@@ -1,6 +1,6 @@
-![](https://github.com/Haru-186/SoulManipulator/wiki/images/ICON.jpg)
-![](https://github.com/Haru-186/SoulManipulator/wiki/images/ICON.jpg)
-![](wiki/images/ICON.jpg)
+![a](https://github.com/Haru-186/SoulManipulator/wiki/images/ICON.jpg)
+![b](https://github.com/Haru-186/SoulManipulator/wiki/images/ICON.jpg)
+![](/wiki/images/ICON.jpg)
 
 <img src="https://github.com/Haru-186/SoulManipulator/wiki/images/ICON.jpg">
 
