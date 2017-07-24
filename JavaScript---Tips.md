@@ -2,7 +2,7 @@
   ![](https://github.com/Haru-186/SoulManipulator/wiki/images/nyoro2.png)
  ![](https://github.com/Haru-186/SoulManipulator/wiki/images/nyoro2.png)
 
-<img src="https://github.com/Haru-186/SoulManipulator/wiki/images/nyoro2.png">
+<img src="https://github.com/Haru-186/SoulManipulator.wiki.git/images/nyoro2.png">
 
 # このページは？
 JavaScript で重要そうなものを、つらつら書いていきます。
