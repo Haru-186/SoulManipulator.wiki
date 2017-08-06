@@ -73,6 +73,21 @@ http://yume-build.com/blog/archives/35
 「$」から始める変数名を見かけるが、言語仕様的には特に意味はなく、普通のアルファベット1文字として同様に扱われる。
 基本、「$」は命名規則用の記号の模様。
 
+## 「.prototype」について
+新規に関数を生成すると、自動的に「.prototype」プロパティが生成される。
+
+例えば以下のような関数を生成した時点で、proto.prototypeプロパティが自動で生成される。
+```
+function proto() {} //proto.prototypeは自動で生成
+```
+
+.prototypeプロパティは、親への参照を保持するためのプロパティで初期値は空になっている。
+親としたい関数を.prototypeプロパティに代入することで、子の関数から親の関数が使用できるようになる。
+
+参照：
+http://qiita.com/takeharu/items/809114f943208aaf55b3
+
+
 ---
 # JavaScriptについて
 
