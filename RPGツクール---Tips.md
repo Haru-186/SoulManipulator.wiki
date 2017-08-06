@@ -22,3 +22,17 @@ rpg_windows.js　メニューやウィンドウ画面などの位置・大きさ
 rpg_object.js　全ての部署が共通で使えるお道具箱  
 
 プラグインを作るときは、フックする関数を探す際に上記のいずれかからあたりを付けて探していく。
+
+## rpg_managers.js
+定義されてる関数シンボル。
+
+* AudioManager
+* BattleManager
+* ConfigManager
+* DataManager
+* ImageManager
+* PluginManager
+* SceneManager
+* SoundManager
+* StrageManager
+* TextManager
