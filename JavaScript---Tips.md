@@ -9,7 +9,7 @@ JavaScript で重要そうなものを、つらつら書いていきます。
 https://developer.mozilla.org/ja/docs/Web/JavaScript
 
 ## var変数は非推奨
-ES5 か ES6 からか、var変数宣言は非推奨になった。(ES5, 6 は JavaScript のバージョン. )  
+ES5 か ES6 からか、var変数宣言は非推奨になった。(ES5, ES6 は JavaScript のバージョン. )  
 代わりに let, const を使うべき。  
 
 参照： https://sbfl.net/blog/2016/07/14/javascript-var-let-const/
